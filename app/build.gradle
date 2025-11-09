@@ -3,10 +3,11 @@ plugins {
 }
 
 android {
+    namespace "com.informatika.mobilecomponentslabAlifah"
     compileSdk 31
 
     defaultConfig {
-        applicationId "com.mobilecomponentslabAlifah"
+        applicationId "com.informatika.mobilecomponentslabAlifah"
         minSdk 21
         targetSdk 31
         versionCode 1

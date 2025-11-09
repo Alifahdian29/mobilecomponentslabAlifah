@@ -3,12 +3,13 @@
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
-        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabsriayu/app/src/main/res/layout/activity_alarm.xml" value="0.1" />
-        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabsriayu/app/src/main/res/layout/activity_main.xml" value="0.1" />
-        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabsriayu/app/src/main/res/layout/activity_recycler_view.xml" value="0.13722826086956522" />
-        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabsriayu/app/src/main/res/layout/activity_room.xml" value="0.13722826086956522" />
-        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabsriayu/app/src/main/res/layout/activity_shared_prefs.xml" value="0.13722826086956522" />
-        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabsriayu/app/src/main/res/layout/item_task.xml" value="0.13722826086956522" />
+        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabAlifah/app/src/main/res/layout/activity_alarm.xml" value="0.1" />
+        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabAlifah/app/src/main/res/layout/activity_main.xml" value="0.1" />
+        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabAlifah/app/src/main/res/layout/activity_recycler_view.xml" value="0.13722826086956522" />
+        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabAlifah/app/src/main/res/layout/activity_room.xml" value="0.13722826086956522" />
+        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabAlifah/app/src/main/res/layout/activity_shared_prefs.xml" value="0.13722826086956522" />
+        <entry key="..\:/Users/Sri Ayu/AndroidStudioProjects/mobilecomponentslabAlifah/app/src/main/res/layout/item_task.xml" value="0.13722826086956522" />
+        <entry key="..\:/mobilecomponentslabAlifah-main/app/src/main/res/layout/activity_main.xml" value="0.1" />
       </map>
     </option>
   </component>
